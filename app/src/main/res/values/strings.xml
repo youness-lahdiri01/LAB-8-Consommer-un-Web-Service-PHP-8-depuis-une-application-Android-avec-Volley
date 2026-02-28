@@ -1,0 +1,12 @@
+<resources>
+
+    <string name="app_name">projet</string>
+
+    <string-array name="villes">
+        <item>fes</item>
+        <item>Agadir</item>
+        <item>Rabat</item>
+        <item>Tanger</item>
+    </string-array>
+
+</resources>
